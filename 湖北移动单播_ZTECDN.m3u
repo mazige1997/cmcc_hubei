@@ -1,0 +1,403 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="SiTV欢笑剧场-4K 12.5M" group-title="4K频道",SiTV欢笑剧场-4K 12.5M
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000007000010001/1.m3u8?channel-id=bestzb&Contentid=5000000007000010001&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="北京卫视 4K 33.5M" group-title="4K频道",北京卫视 4K 33.5M
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000006000280023/1.m3u8?channel-id=ystenlive&Contentid=1000000006000280023&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视频道",CCTV-1
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000018602/1.m3u8?channel-id=ystenlive&Contentid=1000000001000018602&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视频道",CCTV-2
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000011000031101/1.m3u8?channel-id=bestzb&Contentid=5000000011000031101&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV-3" group-title="央视频道",CCTV-3
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000013682/1.m3u8?channel-id=ystenlive&Contentid=1000000001000013682&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV-4" group-title="央视频道",CCTV-4
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000011000031102/1.m3u8?channel-id=bestzb&Contentid=5000000011000031102&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV-5" group-title="央视频道",CCTV-5
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000005000025222/1.m3u8?channel-id=ystenlive&Contentid=1000000005000025222&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV-5+" group-title="央视频道",CCTV-5+
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000011000031127/1.m3u8?channel-id=bestzb&Contentid=5000000011000031127&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV-6" group-title="央视频道",CCTV-6
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000001737/1.m3u8?channel-id=ystenlive&Contentid=1000000001000001737&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV-7" group-title="央视频道",CCTV-7
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000024341/1.m3u8?channel-id=ystenlive&Contentid=1000000001000024341&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV-8" group-title="央视频道",CCTV-8
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000031433/1.m3u8?channel-id=ystenlive&Contentid=1000000001000031433&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV-9" group-title="央视频道",CCTV-9
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000014583/1.m3u8?channel-id=ystenlive&Contentid=1000000001000014583&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视频道",CCTV-10
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000023734/1.m3u8?channel-id=ystenlive&Contentid=1000000001000023734&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV-11" group-title="央视频道",CCTV-11
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000011000031106/1.m3u8?channel-id=bestzb&Contentid=5000000011000031106&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV-12" group-title="央视频道",CCTV-12
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000032494/1.m3u8?channel-id=ystenlive&Contentid=1000000001000032494&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视频道",CCTV-13
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000011000031108/1.m3u8?channel-id=bestzb&Contentid=5000000011000031108&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV-14" group-title="央视频道",CCTV-14
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000008170/1.m3u8?channel-id=ystenlive&Contentid=1000000001000008170&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV-15" group-title="央视频道",CCTV-15
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000011000031109/1.m3u8?channel-id=bestzb&Contentid=5000000011000031109&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV-16" group-title="央视频道",CCTV-16
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000006000233002/1.m3u8?channel-id=ystenlive&Contentid=1000000006000233002&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV-17" group-title="央视频道",CCTV-17
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000006000268004/1.m3u8?channel-id=ystenlive&Contentid=1000000006000268004&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="安多卫视" group-title="卫视频道",安多卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000005000266001/1.m3u8?channel-id=ystenlive&Contentid=1000000005000266001&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视频道",安徽卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000030159/1.m3u8?channel-id=ystenlive&Contentid=1000000001000030159&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="北京卫视" group-title="卫视频道",北京卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000021288/1.m3u8?channel-id=ystenlive&Contentid=1000000001000021288&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="兵团卫视" group-title="卫视频道",兵团卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN126389BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="重庆卫视" group-title="卫视频道",重庆卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000001096/1.m3u8?channel-id=ystenlive&Contentid=1000000001000001096&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="大湾区卫视" group-title="卫视频道",大湾区卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000045/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000045&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="东方卫视" group-title="卫视频道",东方卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000005866/1.m3u8?channel-id=ystenlive&Contentid=1000000001000005866&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="东南卫视" group-title="卫视频道",东南卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000005000265033/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265033&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视频道",甘肃卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000011000031121/1.m3u8?channel-id=bestzb&Contentid=5000000011000031121&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视频道",广东卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000014176/1.m3u8?channel-id=ystenlive&Contentid=1000000001000014176&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="广西卫视" group-title="卫视频道",广西卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000011000031118/1.m3u8?channel-id=bestzb&Contentid=5000000011000031118&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="贵州卫视" group-title="卫视频道",贵州卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN4252663BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="海南卫视" group-title="卫视频道",海南卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN4252684BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="河北卫视" group-title="卫视频道",河北卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000006000040016/1.m3u8?channel-id=bestzb&Contentid=5000000006000040016&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="河南卫视" group-title="卫视频道",河南卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000011000031119/1.m3u8?channel-id=bestzb&Contentid=5000000011000031119&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视频道",黑龙江卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000001925/1.m3u8?channel-id=ystenlive&Contentid=1000000001000001925&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="湖北卫视" group-title="卫视频道",湖北卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000024621/1.m3u8?channel-id=ystenlive&Contentid=1000000001000024621&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="湖南卫视" group-title="卫视频道",湖南卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000032695/1.m3u8?channel-id=ystenlive&Contentid=1000000001000032695&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="吉林卫视" group-title="卫视频道",吉林卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000011000031117/1.m3u8?channel-id=bestzb&Contentid=5000000011000031117&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视频道",江苏卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000001828/1.m3u8?channel-id=ystenlive&Contentid=1000000001000001828&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="江西卫视" group-title="卫视频道",江西卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000006000268001/1.m3u8?channel-id=ystenlive&Contentid=1000000006000268001&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="康巴卫视" group-title="卫视频道",康巴卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000005000266002/1.m3u8?channel-id=ystenlive&Contentid=1000000005000266002&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="卫视频道",辽宁卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000001945/1.m3u8?channel-id=ystenlive&Contentid=1000000001000001945&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="卫视频道",内蒙古卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN79469BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="卫视频道",宁夏卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000006000040022/1.m3u8?channel-id=bestzb&Contentid=5000000006000040022&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="农林卫视" group-title="卫视频道",农林卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000002000000107/1.m3u8?channel-id=hnbblive&Contentid=2000000002000000107&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="青海卫视" group-title="卫视频道",青海卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN67026BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="三沙卫视" group-title="卫视频道",三沙卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000002000000106/1.m3u8?channel-id=hnbblive&Contentid=2000000002000000106&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="山东卫视" group-title="卫视频道",山东卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000016568/1.m3u8?channel-id=ystenlive&Contentid=1000000001000016568&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="山西卫视" group-title="卫视频道",山西卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN1344BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="陕西卫视" group-title="卫视频道",陕西卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6000056BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="深圳卫视" group-title="卫视频道",深圳卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000009227/1.m3u8?channel-id=ystenlive&Contentid=1000000001000009227&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="四川卫视" group-title="卫视频道",四川卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN3840706BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="天津卫视" group-title="卫视频道",天津卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000003475/1.m3u8?channel-id=ystenlive&Contentid=1000000001000003475&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="西藏藏语卫视" group-title="卫视频道",西藏藏语卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000002000021549/1.m3u8?channel-id=bestzb&Contentid=5000000002000021549&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="西藏卫视" group-title="卫视频道",西藏卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN77574BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="厦门卫视" group-title="卫视频道",厦门卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000005000266006/1.m3u8?channel-id=ystenlive&Contentid=1000000005000266006&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="新疆卫视" group-title="卫视频道",新疆卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN126387BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="延边卫视" group-title="卫视频道",延边卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000049/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000049&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="云南卫视" group-title="卫视频道",云南卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000011000031120/1.m3u8?channel-id=bestzb&Contentid=5000000011000031120&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000014260/1.m3u8?channel-id=ystenlive&Contentid=1000000001000014260&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="湖北教育" group-title="湖北频道",湖北教育
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638072a6cbbf6/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="湖北经视" group-title="湖北频道",湖北经视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63807203543e3/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="湖北垄上" group-title="湖北频道",湖北垄上
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638072463c333/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="湖北影视" group-title="湖北频道",湖北影视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6380728abccd2/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="湖北综合" group-title="湖北频道",湖北综合
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638072216f7da/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV兵器科技" group-title="央视台",CCTV兵器科技
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638077907bdcd/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV第一剧场" group-title="央视台",CCTV第一剧场
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638077f5ca035/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV电视指南" group-title="央视台",CCTV电视指南
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638078586a829/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV风云音乐" group-title="央视台",CCTV风云音乐
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63807810519fb/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV风云足球" group-title="央视台",CCTV风云足球
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638077160c04a/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV高尔夫网球" group-title="央视台",CCTV高尔夫网球
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63807743b61bb/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV怀旧剧场" group-title="央视台",CCTV怀旧剧场
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6380783f9a29a/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV女性时尚" group-title="央视台",CCTV女性时尚
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638078715ba68/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV世界地理" group-title="央视台",CCTV世界地理
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638077a61f4f3/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV央视台球" group-title="央视台",CCTV央视台球
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6380775932cff/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="CCTV-4K" group-title="央视台",CCTV-4K
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6604ddd5cf779/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="CGTN" group-title="央视台",CGTN
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63806f4f64099/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="CGTN 阿拉伯语" group-title="央视台",CGTN 阿拉伯语
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638071b0e6a2c/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="CGTN 俄语" group-title="央视台",CGTN 俄语
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638071d299009/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="CGTN 法语" group-title="央视台",CGTN 法语
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63806fb631afe/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="CGTN 纪录" group-title="央视台",CGTN 纪录
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63a15d0ee63f3/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="CGTN 西班牙语" group-title="央视台",CGTN 西班牙语
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63806f81c8eb5/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="CHC动作电影" group-title="影视剧场",CHC动作电影
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6380763222d00/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="CHC家庭影院" group-title="影视剧场",CHC家庭影院
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63807601b19dd/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="CHC影迷电影" group-title="影视剧场",CHC影迷电影
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6380764b172c9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="Hot 爱科幻" group-title="影视剧场",Hot 爱科幻
+http://ztecdn.hb.chinamobile.com:6060/000000001001/6000000006000020630/1.m3u8?channel-id=wasusyt&Contentid=6000000006000020630&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="Hot 爱浪漫" group-title="影视剧场",Hot 爱浪漫
+http://ztecdn.hb.chinamobile.com:6060/000000001001/6000000006000040630/1.m3u8?channel-id=wasusyt&Contentid=6000000006000040630&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="Hot 爱喜剧" group-title="影视剧场",Hot 爱喜剧
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000004000000032/1.m3u8?channel-id=hnbblive&Contentid=2000000004000000032&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="Hot 爱悬疑" group-title="影视剧场",Hot 爱悬疑
+http://ztecdn.hb.chinamobile.com:6060/000000001001/6000000006000050630/1.m3u8?channel-id=wasusyt&Contentid=6000000006000050630&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="Hot 爱院线" group-title="影视剧场",Hot 爱院线
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000004000000034/1.m3u8?channel-id=hnbblive&Contentid=2000000004000000034&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="Hot 精品剧场" group-title="影视剧场",Hot 精品剧场
+http://ztecdn.hb.chinamobile.com:6060/000000001001/8230197131234717902/1.m3u8?channel-id=wasusyt&Contentid=8230197131234717902&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="Hot 欧美影院" group-title="影视剧场",Hot 欧美影院
+http://ztecdn.hb.chinamobile.com:6060/000000001001/7185203501769528108/1.m3u8?channel-id=wasusyt&Contentid=7185203501769528108&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="Hot 亚洲影院" group-title="影视剧场",Hot 亚洲影院
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000004000000006/1.m3u8?channel-id=hnbblive&Contentid=2000000004000000006&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV爱情喜剧" group-title="影视剧场",NewTV爱情喜剧
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000010/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000010&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV超级电视剧" group-title="影视剧场",NewTV超级电视剧
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000006000268003/1.m3u8?channel-id=ystenlive&Contentid=1000000006000268003&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV超级电影" group-title="影视剧场",NewTV超级电影
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000003000012426/1.m3u8?channel-id=ystenlive&Contentid=1000000003000012426&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV超级综艺" group-title="影视剧场",NewTV超级综艺
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000006000268002/1.m3u8?channel-id=ystenlive&Contentid=1000000006000268002&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV潮妈辣婆" group-title="影视剧场",NewTV潮妈辣婆
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000018/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000018&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV东北剧场" group-title="影视剧场",NewTV东北剧场
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000005000266013/1.m3u8?channel-id=ystenlive&Contentid=1000000005000266013&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV东北热剧" group-title="影视剧场",NewTV东北热剧
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000051/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000051&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV动作电影" group-title="影视剧场",NewTV动作电影
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000017/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000017&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV古装剧场" group-title="影视剧场",NewTV古装剧场
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000024/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000024&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV欢乐剧场" group-title="影视剧场",NewTV欢乐剧场
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000050/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000050&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV家庭剧场" group-title="影视剧场",NewTV家庭剧场
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000004000008284/1.m3u8?channel-id=ystenlive&Contentid=1000000004000008284&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV金牌综艺" group-title="影视剧场",NewTV金牌综艺
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000004000026167/1.m3u8?channel-id=ystenlive&Contentid=1000000004000026167&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV精品大剧" group-title="影视剧场",NewTV精品大剧
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000004000013968/1.m3u8?channel-id=ystenlive&Contentid=1000000004000013968&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV精品记录" group-title="影视剧场",NewTV精品记录
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000019/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000019&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV精品综合" group-title="影视剧场",NewTV精品综合
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000004000019008/1.m3u8?channel-id=ystenlive&Contentid=1000000004000019008&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV惊悚悬疑" group-title="影视剧场",NewTV惊悚悬疑
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000004000024282/1.m3u8?channel-id=ystenlive&Contentid=1000000004000024282&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV军旅剧场" group-title="影视剧场",NewTV军旅剧场
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000014/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000014&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV魅力潇湘" group-title="影视剧场",NewTV魅力潇湘
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000006197/1.m3u8?channel-id=ystenlive&Contentid=1000000001000006197&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV明星大片" group-title="影视剧场",NewTV明星大片
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000016/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000016&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV炫舞未来" group-title="影视剧场",NewTV炫舞未来
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000000515/1.m3u8?channel-id=ystenlive&Contentid=1000000001000000515&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="SiTV动漫秀场" group-title="影视剧场",SiTV动漫秀场
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000011000031113/1.m3u8?channel-id=bestzb&Contentid=5000000011000031113&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="SiTV都市剧场" group-title="影视剧场",SiTV都市剧场
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000011000031111/1.m3u8?channel-id=bestzb&Contentid=5000000011000031111&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="SiTV欢笑剧场" group-title="影视剧场",SiTV欢笑剧场
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000002000009455/1.m3u8?channel-id=bestzb&Contentid=5000000002000009455&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="SiTV金色学堂" group-title="影视剧场",SiTV金色学堂
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000010000026105/1.m3u8?channel-id=bestzb&Contentid=5000000010000026105&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="SiTV乐游" group-title="影视剧场",SiTV乐游
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000011000031112/1.m3u8?channel-id=bestzb&Contentid=5000000011000031112&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="SiTV生活时尚" group-title="影视剧场",SiTV生活时尚
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000002000019634/1.m3u8?channel-id=bestzb&Contentid=5000000002000019634&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="SiTV游戏风云" group-title="影视剧场",SiTV游戏风云
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000002000027005/1.m3u8?channel-id=bestzb&Contentid=5000000002000027005&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="爱谍战" group-title="影视剧场",爱谍战
+http://ztecdn.hb.chinamobile.com:6060/000000001001/6000000006000070630/1.m3u8?channel-id=wasusyt&Contentid=6000000006000070630&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="东方影视" group-title="影视剧场",东方影视
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000002000000013/1.m3u8?channel-id=hnbblive&Contentid=2000000002000000013&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="黑莓电影" group-title="影视剧场",黑莓电影
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000001/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000001&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="Hot 爱体育" group-title="体育频道",Hot 爱体育
+http://ztecdn.hb.chinamobile.com:6060/000000001001/6000000006000290630/1.m3u8?channel-id=wasusyt&Contentid=6000000006000290630&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV超级体育" group-title="体育频道",NewTV超级体育
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000009601/1.m3u8?channel-id=ystenlive&Contentid=1000000001000009601&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV精品体育" group-title="体育频道",NewTV精品体育
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000004000014634/1.m3u8?channel-id=ystenlive&Contentid=1000000004000014634&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV中国功夫" group-title="体育频道",NewTV中国功夫
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000009/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000009&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="哒啵电竞" group-title="体育频道",哒啵电竞
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000006000032327/1.m3u8?channel-id=ystenlive&Contentid=1000000006000032327&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="哒啵赛事" group-title="体育频道",哒啵赛事
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000039/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000039&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="黑莓电竞" group-title="体育频道",黑莓电竞
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000003775/1.m3u8?channel-id=ystenlive&Contentid=1000000001000003775&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="睛彩广场舞" group-title="体育频道",睛彩广场舞
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000062/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000062&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="睛彩竞技" group-title="体育频道",睛彩竞技
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000060/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000060&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="睛彩篮球" group-title="体育频道",睛彩篮球
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000061/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000061&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="睛彩青少" group-title="体育频道",睛彩青少
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000068/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000068&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="咪咕全民热练" group-title="体育频道",咪咕全民热练
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000006000270007/1.m3u8?channel-id=ystenlive&Contentid=1000000006000270007&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="咪咕视界" group-title="体育频道",咪咕视界
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000063/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000063&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="咪咕视频" group-title="体育频道",咪咕视频
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000006000270001/1.m3u8?channel-id=ystenlive&Contentid=1000000006000270001&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="武术世界" group-title="体育频道",武术世界
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638078be5d654/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="五星体育" group-title="体育频道",五星体育
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000002000000007/1.m3u8?channel-id=hnbblive&Contentid=2000000002000000007&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV精品萌宠" group-title="少儿动画",NewTV精品萌宠
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000067/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000067&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="哈哈炫动" group-title="少儿动画",哈哈炫动
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000011000031123/1.m3u8?channel-id=bestzb&Contentid=5000000011000031123&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="黑莓动画" group-title="少儿动画",黑莓动画
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000002/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000002&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="金鹰卡通" group-title="少儿动画",金鹰卡通
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6000057BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="卡酷少儿" group-title="少儿动画",卡酷少儿
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN164297BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="优漫卡通" group-title="少儿动画",优漫卡通
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000202/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000202&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV军事评论" group-title="新闻财经",NewTV军事评论
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000022/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000022&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="财富天下" group-title="新闻财经",财富天下
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000002000000069/1.m3u8?channel-id=hnbblive&Contentid=2000000002000000069&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="第一财经" group-title="新闻财经",第一财经
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000002000000004/1.m3u8?channel-id=hnbblive&Contentid=2000000002000000004&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="东方财经" group-title="新闻财经",东方财经
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000007000010003/1.m3u8?channel-id=bestzb&Contentid=5000000007000010003&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="法治天地" group-title="新闻财经",法治天地
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000002000000014/1.m3u8?channel-id=hnbblive&Contentid=2000000002000000014&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="家庭理财" group-title="新闻财经",家庭理财
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000011000031210/1.m3u8?channel-id=bestzb&Contentid=5000000011000031210&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="上海新闻综合" group-title="新闻财经",上海新闻综合
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000002000000005/1.m3u8?channel-id=hnbblive&Contentid=2000000002000000005&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="掌上财金" group-title="新闻财经",掌上财金
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000114/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000114&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="中国天气" group-title="新闻财经",中国天气
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000002000000057/1.m3u8?channel-id=hnbblive&Contentid=2000000002000000057&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="BRTV纪实科教" group-title="纪实生活",BRTV纪实科教
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000005000265020/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265020&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="Hot 爱科学" group-title="纪实生活",Hot 爱科学
+http://ztecdn.hb.chinamobile.com:6060/000000001001/6000000006000160630/1.m3u8?channel-id=wasusyt&Contentid=6000000006000160630&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="Hot 爱历史" group-title="纪实生活",Hot 爱历史
+http://ztecdn.hb.chinamobile.com:6060/000000001001/6000000006000150630/1.m3u8?channel-id=wasusyt&Contentid=6000000006000150630&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="Hot 爱旅行" group-title="纪实生活",Hot 爱旅行
+http://ztecdn.hb.chinamobile.com:6060/000000001001/6000000006000250630/1.m3u8?channel-id=wasusyt&Contentid=6000000006000250630&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="Hot 爱奇谈" group-title="纪实生活",Hot 爱奇谈
+http://ztecdn.hb.chinamobile.com:6060/000000001001/6000000006000270630/1.m3u8?channel-id=wasusyt&Contentid=6000000006000270630&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="Hot 风尚音乐" group-title="纪实生活",Hot 风尚音乐
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5529729098703832176/1.m3u8?channel-id=wasusyt&Contentid=5529729098703832176&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV精品纪录" group-title="纪实生活",NewTV精品纪录
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000004000013730/1.m3u8?channel-id=ystenlive&Contentid=1000000004000013730&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV农业致富" group-title="纪实生活",NewTV农业致富
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000003/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000003&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NewTV怡伴健康" group-title="纪实生活",NewTV怡伴健康
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000005000266011/1.m3u8?channel-id=ystenlive&Contentid=1000000005000266011&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="冬奥纪实" group-title="纪实生活",冬奥纪实
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000001000001910/1.m3u8?channel-id=ystenlive&Contentid=1000000001000001910&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="家电食品" group-title="纪实生活",家电食品
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000006000269002/1.m3u8?channel-id=ystenlive&Contentid=1000000006000269002&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="健康养生" group-title="纪实生活",健康养生
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000006000269001/1.m3u8?channel-id=ystenlive&Contentid=1000000006000269001&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="金鹰纪实" group-title="纪实生活",金鹰纪实
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000011000031203/1.m3u8?channel-id=bestzb&Contentid=5000000011000031203&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="精品家居" group-title="纪实生活",精品家居
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000005000004811/1.m3u8?channel-id=ystenlive&Contentid=1000000005000004811&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="求索纪录" group-title="纪实生活",求索纪录
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000004000000010/1.m3u8?channel-id=hnbblive&Contentid=2000000004000000010&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="万人推荐" group-title="纪实生活",万人推荐
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000006000269003/1.m3u8?channel-id=ystenlive&Contentid=1000000006000269003&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="文化收藏" group-title="纪实生活",文化收藏
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000006000269004/1.m3u8?channel-id=ystenlive&Contentid=1000000006000269004&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="文物宝库" group-title="纪实生活",文物宝库
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638078a346161/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="银发生活" group-title="纪实生活",银发生活
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000005000018408/1.m3u8?channel-id=ystenlive&Contentid=1000000005000018408&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="运动文旅" group-title="纪实生活",运动文旅
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000006000269005/1.m3u8?channel-id=ystenlive&Contentid=1000000006000269005&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="东方购物" group-title="购物频道",东方购物
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000007000010004/1.m3u8?channel-id=bestzb&Contentid=5000000007000010004&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="购物频道轮播" group-title="购物频道",购物频道轮播
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000005000003651/1.m3u8?channel-id=ystenlive&Contentid=1000000005000003651&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="好易购" group-title="购物频道",好易购
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000035/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000035&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="家有购物" group-title="购物频道",家有购物
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000201/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000201&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="央广购物" group-title="购物频道",央广购物
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000036/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000036&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="优购物" group-title="购物频道",优购物
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000057/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000057&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="CETV-1" group-title="其他频道",CETV-1
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000005000265034/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265034&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="CETV-2" group-title="其他频道",CETV-2
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000005000266004/1.m3u8?channel-id=ystenlive&Contentid=1000000005000266004&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="CETV-4" group-title="其他频道",CETV-4
+http://ztecdn.hb.chinamobile.com:6060/000000001001/5000000011000031126/1.m3u8?channel-id=bestzb&Contentid=5000000011000031126&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="JJ斗地主" group-title="其他频道",JJ斗地主
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000006000290025/1.m3u8?channel-id=ystenlive&Contentid=1000000006000290025&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="NMTV 内蒙古蒙语" group-title="其他频道",NMTV 内蒙古蒙语
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000002000000108/1.m3u8?channel-id=hnbblive&Contentid=2000000002000000108&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="广东珠江" group-title="其他频道",广东珠江
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000033/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000033&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="快乐垂钓" group-title="其他频道",快乐垂钓
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000002000000067/1.m3u8?channel-id=hnbblive&Contentid=2000000002000000067&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="梨园" group-title="其他频道",梨园
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6380788ba7bed/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="上海都市" group-title="其他频道",上海都市
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000002000000012/1.m3u8?channel-id=hnbblive&Contentid=2000000002000000012&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="上海教育电视台" group-title="其他频道",上海教育电视台
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000002000000109/1.m3u8?channel-id=hnbblive&Contentid=2000000002000000109&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="BesTV百视通" group-title="未定与轮播",BesTV百视通
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000002000000098/1.m3u8?channel-id=hnbblive&Contentid=2000000002000000098&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="未定名 000003" group-title="未定与轮播",未定名 000003
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000004000000003/1.m3u8?channel-id=hnbblive&Contentid=2000000004000000003&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="未定名 000007" group-title="未定与轮播",未定名 000007
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000004000000007/1.m3u8?channel-id=hnbblive&Contentid=2000000004000000007&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="未定名 000012" group-title="未定与轮播",未定名 000012
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000004000000012/1.m3u8?channel-id=hnbblive&Contentid=2000000004000000012&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="未定名 000013" group-title="未定与轮播",未定名 000013
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000004000000013/1.m3u8?channel-id=hnbblive&Contentid=2000000004000000013&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="未定名 000015" group-title="未定与轮播",未定名 000015
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000004000000015/1.m3u8?channel-id=hnbblive&Contentid=2000000004000000015&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="未定名 000017" group-title="未定与轮播",未定名 000017
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000004000000017/1.m3u8?channel-id=hnbblive&Contentid=2000000004000000017&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="未定名 000107" group-title="未定与轮播",未定名 000107
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000107/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000107&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="未定名 000115" group-title="未定与轮播",未定名 000115
+http://ztecdn.hb.chinamobile.com:6060/000000001001/2000000003000000115/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000115&livemode=1&stbId=m&m3u8_level=2
+#EXTINF:-1 tvg-name="未定名 290024" group-title="未定与轮播",未定名 290024
+http://ztecdn.hb.chinamobile.com:6060/000000001001/1000000006000290024/1.m3u8?channel-id=ystenlive&Contentid=1000000006000290024&livemode=1&stbId=m&m3u8_level=2
