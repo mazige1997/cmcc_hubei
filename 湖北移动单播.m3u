@@ -1,0 +1,667 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="CCTV16 4K" tvg-id="" tvg-logo="" group-title="4K",CCTV16 4K
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000629
+#EXTINF:-1 tvg-name="CCTV4K 4K" tvg-id="" tvg-logo="" group-title="4K",CCTV4K 4K
+http://111.48.34.164/000000000000/PLTV/88888888/224/3221230571/1.m3u8
+#EXTINF:-1 tvg-name="湖南卫视 4K" tvg-id="" tvg-logo="" group-title="4K",湖南卫视 4K
+rtsp://111.48.34.138:1554/170000004112/HBGD1161024675055546368175052165
+#EXTINF:-1 tvg-name="北京卫视 4K" tvg-id="" tvg-logo="" group-title="4K",北京卫视 4K
+rtsp://111.48.34.138:1554/170000004112/HBGD1099046553413197824376375621
+#EXTINF:-1 tvg-name="广东卫视 4K" tvg-id="" tvg-logo="" group-title="4K",广东卫视 4K
+rtsp://111.48.34.138:1554/170000004112/HBGD1134933830009212928312052749
+#EXTINF:-1 tvg-name="浙江卫视 4K" tvg-id="" tvg-logo="" group-title="4K",浙江卫视 4K
+rtsp://111.48.34.138:1554/170000004112/HBGD1161024372223684608826694195
+#EXTINF:-1 tvg-name="四川卫视 4K" tvg-id="" tvg-logo="" group-title="4K",四川卫视 4K
+rtsp://111.48.34.138:1554/170000004112/HBGD1161024782644719616300513999
+#EXTINF:-1 tvg-name="深圳卫视 4K" tvg-id="" tvg-logo="" group-title="4K",深圳卫视 4K
+rtsp://111.48.34.138:1554/170000004112/HBGD1134934009353457664504975325
+#EXTINF:-1 tvg-name="东方卫视 4K" tvg-id="" tvg-logo="" group-title="4K",东方卫视 4K
+rtsp://111.48.34.138:1554/170000004112/HBGD1161023780712493056528252825
+#EXTINF:-1 tvg-name="山东卫视 4K" tvg-id="" tvg-logo="" group-title="4K",山东卫视 4K
+rtsp://111.48.34.138:1554/170000004112/HBGD1161024518465400832464405079
+#EXTINF:-1 tvg-name="江苏卫视 4K" tvg-id="" tvg-logo="" group-title="4K",江苏卫视 4K
+rtsp://111.48.34.138:1554/170000004112/HBGD1161024061978324992408004965
+#EXTINF:-1 tvg-name="苏州 4K" tvg-id="" tvg-logo="" group-title="4K",苏州 4K
+https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
+#EXTINF:-1 tvg-name="河北 4K" tvg-id="" tvg-logo="" group-title="4K",河北 4K
+https://event.pull.hebtv.com:443/live/live101.m3u8
+#EXTINF:-1 tvg-name="南国都市 HD" tvg-id="" tvg-logo="" group-title="4K",南国都市 HD
+https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
+#EXTINF:-1 tvg-name="多彩文体 4K" tvg-id="" tvg-logo="" group-title="4K",多彩文体 4K
+http://111.48.34.157/000000000000/PLTV/88888888/224/3221230500/1.m3u8
+#EXTINF:-1 tvg-name="江西卫视 4K" tvg-id="" tvg-logo="" group-title="4K",江西卫视 4K
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000432
+#EXTINF:-1 tvg-name="重庆卫视 4K" tvg-id="" tvg-logo="" group-title="4K",重庆卫视 4K
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000541
+#EXTINF:-1 tvg-name="CCTV1 HD" tvg-id="" tvg-logo="" group-title="央视",CCTV1 HD
+rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000131
+#EXTINF:-1 tvg-name="CCTV2 HD" tvg-id="" tvg-logo="" group-title="央视",CCTV2 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000357
+#EXTINF:-1 tvg-name="CCTV3 HD" tvg-id="" tvg-logo="" group-title="央视",CCTV3 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000391
+#EXTINF:-1 tvg-name="CCTV4 HD" tvg-id="" tvg-logo="" group-title="央视",CCTV4 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000409
+#EXTINF:-1 tvg-name="CCTV4欧洲 HD" tvg-id="" tvg-logo="" group-title="央视",CCTV4欧洲 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000558
+#EXTINF:-1 tvg-name="CCTV4美洲 HD" tvg-id="" tvg-logo="" group-title="央视",CCTV4美洲 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000559
+#EXTINF:-1 tvg-name="CCTV5 HD" tvg-id="" tvg-logo="" group-title="央视",CCTV5 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000322
+#EXTINF:-1 tvg-name="CCTV5+ HD" tvg-id="" tvg-logo="" group-title="央视",CCTV5+ HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000503
+#EXTINF:-1 tvg-name="CCTV6 HD" tvg-id="" tvg-logo="" group-title="央视",CCTV6 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000392
+#EXTINF:-1 tvg-name="CCTV7 HD" tvg-id="" tvg-logo="" group-title="央视",CCTV7 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000358
+#EXTINF:-1 tvg-name="CCTV8 HD" tvg-id="" tvg-logo="" group-title="央视",CCTV8 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000393
+#EXTINF:-1 tvg-name="CCTV9 HD" tvg-id="" tvg-logo="" group-title="央视",CCTV9 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000359
+#EXTINF:-1 tvg-name="CCTV10 HD" tvg-id="" tvg-logo="" group-title="央视",CCTV10 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000360
+#EXTINF:-1 tvg-name="CCTV11 HD" tvg-id="" tvg-logo="" group-title="央视",CCTV11 HD
+rtsp://111.48.34.138:1554/170000004112/00000001000000050000000000000583
+#EXTINF:-1 tvg-name="CCTV12 HD" tvg-id="" tvg-logo="" group-title="央视",CCTV12 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000361
+#EXTINF:-1 tvg-name="CCTV13 HD" tvg-id="" tvg-logo="" group-title="央视",CCTV13 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000514
+#EXTINF:-1 tvg-name="CCTV14 HD" tvg-id="" tvg-logo="" group-title="央视",CCTV14 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000362
+#EXTINF:-1 tvg-name="CCTV15 HD" tvg-id="" tvg-logo="" group-title="央视",CCTV15 HD
+rtsp://111.48.34.138:1554/170000004112/00000001000000050000000000000587
+#EXTINF:-1 tvg-name="CCTV16 HD" tvg-id="" tvg-logo="" group-title="央视",CCTV16 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000612
+#EXTINF:-1 tvg-name="CCTV17 HD" tvg-id="" tvg-logo="" group-title="央视",CCTV17 HD
+rtsp://111.48.34.138:1554/170000004112/00000001000000050000000000000580
+#EXTINF:-1 tvg-name="CCTV4K HD" tvg-id="" tvg-logo="" group-title="央视",CCTV4K HD
+rtsp://111.48.34.138:1554/170000004112/HBGD9935055570721873923307127370
+#EXTINF:-1 tvg-name="CGTN HD" tvg-id="" tvg-logo="" group-title="央视",CGTN HD
+rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000127
+#EXTINF:-1 tvg-name="CGTN纪录 HD" tvg-id="" tvg-logo="" group-title="央视",CGTN纪录 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000560
+#EXTINF:-1 tvg-name="CGTN阿语 HD" tvg-id="" tvg-logo="" group-title="央视",CGTN阿语 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000563
+#EXTINF:-1 tvg-name="CGTN俄语 HD" tvg-id="" tvg-logo="" group-title="央视",CGTN俄语 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000564
+#EXTINF:-1 tvg-name="CGTN法语 HD" tvg-id="" tvg-logo="" group-title="央视",CGTN法语 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000562
+#EXTINF:-1 tvg-name="CGTN西语 HD" tvg-id="" tvg-logo="" group-title="央视",CGTN西语 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000561
+#EXTINF:-1 tvg-name="CETV1 HD" tvg-id="" tvg-logo="" group-title="央视",CETV1 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000342
+#EXTINF:-1 tvg-name="CETV2 SD" tvg-id="" tvg-logo="" group-title="央视",CETV2 SD
+rtsp://111.48.34.138:1554/170000004112/00005000000000000000000000000251
+#EXTINF:-1 tvg-name="CETV4 HD" tvg-id="" tvg-logo="" group-title="央视",CETV4 HD
+http://111.48.34.189/000000000000/PLTV/88888888/224/3221230626/1.m3u8
+#EXTINF:-1 tvg-name="兵器科技 HD" tvg-id="" tvg-logo="" group-title="央视",兵器科技 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000307
+#EXTINF:-1 tvg-name="世界地理 HD" tvg-id="" tvg-logo="" group-title="央视",世界地理 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000320
+#EXTINF:-1 tvg-name="怀旧剧场 HD" tvg-id="" tvg-logo="" group-title="央视",怀旧剧场 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000318
+#EXTINF:-1 tvg-name="风云音乐 HD" tvg-id="" tvg-logo="" group-title="央视",风云音乐 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000319
+#EXTINF:-1 tvg-name="央视台球 HD" tvg-id="" tvg-logo="" group-title="央视",央视台球 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000348
+#EXTINF:-1 tvg-name="高尔夫网球 HD" tvg-id="" tvg-logo="" group-title="央视",高尔夫网球 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000312
+#EXTINF:-1 tvg-name="风云足球 HD" tvg-id="" tvg-logo="" group-title="央视",风云足球 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000310
+#EXTINF:-1 tvg-name="第一剧场 HD" tvg-id="" tvg-logo="" group-title="央视",第一剧场 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000305
+#EXTINF:-1 tvg-name="女性时尚 HD" tvg-id="" tvg-logo="" group-title="央视",女性时尚 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000315
+#EXTINF:-1 tvg-name="电视指南 HD" tvg-id="" tvg-logo="" group-title="央视",电视指南 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000316
+#EXTINF:-1 tvg-name="老故事 SD" tvg-id="" tvg-logo="" group-title="央视",老故事 SD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000314
+#EXTINF:-1 tvg-name="CHC动作电影 HD" tvg-id="" tvg-logo="" group-title="卫视",CHC动作电影 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000523
+#EXTINF:-1 tvg-name="CHC影迷电影 HD" tvg-id="" tvg-logo="" group-title="卫视",CHC影迷电影 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000539
+#EXTINF:-1 tvg-name="CHC家庭影院 HD" tvg-id="" tvg-logo="" group-title="卫视",CHC家庭影院 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000522
+#EXTINF:-1 tvg-name="凤凰中文 HD" tvg-id="" tvg-logo="" group-title="卫视",凤凰中文 HD
+rtsp://111.48.34.138:1554/170000004112/HBGD1097583753909997568843788306
+#EXTINF:-1 tvg-name="凤凰资讯 HD" tvg-id="" tvg-logo="" group-title="卫视",凤凰资讯 HD
+rtsp://111.48.34.138:1554/170000004112/HBGD1097583896160083968342677179
+#EXTINF:-1 tvg-name="湖南卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",湖南卫视 HD
+rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000174
+#EXTINF:-1 tvg-name="东方卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",东方卫视 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000198
+#EXTINF:-1 tvg-name="江苏卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",江苏卫视 HD
+rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000177
+#EXTINF:-1 tvg-name="浙江卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",浙江卫视 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000195
+#EXTINF:-1 tvg-name="北京卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",北京卫视 HD
+rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000173
+#EXTINF:-1 tvg-name="广东卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",广东卫视 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000197
+#EXTINF:-1 tvg-name="深圳卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",深圳卫视 HD
+rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000176
+#EXTINF:-1 tvg-name="安徽卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",安徽卫视 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000325
+#EXTINF:-1 tvg-name="湖北卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",湖北卫视 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000194
+#EXTINF:-1 tvg-name="黑龙江卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",黑龙江卫视 HD
+rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000175
+#EXTINF:-1 tvg-name="江西卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",江西卫视 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000396
+#EXTINF:-1 tvg-name="辽宁卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",辽宁卫视 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000326
+#EXTINF:-1 tvg-name="山东卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",山东卫视 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000324
+#EXTINF:-1 tvg-name="天津卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",天津卫视 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000323
+#EXTINF:-1 tvg-name="重庆卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",重庆卫视 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000418
+#EXTINF:-1 tvg-name="东南卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",东南卫视 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000346
+#EXTINF:-1 tvg-name="贵州卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",贵州卫视 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000419
+#EXTINF:-1 tvg-name="四川卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",四川卫视 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000464
+#EXTINF:-1 tvg-name="河南卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",河南卫视 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000463
+#EXTINF:-1 tvg-name="河北卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",河北卫视 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000447
+#EXTINF:-1 tvg-name="海南卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",海南卫视 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000442
+#EXTINF:-1 tvg-name="广西卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",广西卫视 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000515
+#EXTINF:-1 tvg-name="吉林卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",吉林卫视 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000528
+#EXTINF:-1 tvg-name="陕西卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",陕西卫视 HD
+http://111.48.34.164/000000000000/PLTV/88888888/224/3221230525/1.m3u8
+#EXTINF:-1 tvg-name="山西卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",山西卫视 HD
+http://111.48.34.163/000000000000/PLTV/88888888/224/3221230038/1.m3u8
+#EXTINF:-1 tvg-name="内蒙古卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",内蒙古卫视 HD
+http://111.48.34.177/000000000000/PLTV/88888888/224/3221230039/1.m3u8
+#EXTINF:-1 tvg-name="甘肃卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",甘肃卫视 HD
+rtsp://111.48.34.138:1554/170000004112/HBGD8790008720259235848417405421
+#EXTINF:-1 tvg-name="宁夏卫视 SD" tvg-id="" tvg-logo="" group-title="卫视",宁夏卫视 SD
+http://111.48.34.166/000000000000/PLTV/88888888/224/3221230036/1.m3u8
+#EXTINF:-1 tvg-name="青海卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",青海卫视 HD
+http://111.48.34.236/000000000000/PLTV/88888888/224/3221230101/1.m3u8
+#EXTINF:-1 tvg-name="新疆卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",新疆卫视 HD
+http://111.48.34.157/000000000000/PLTV/88888888/224/3221230659/1.m3u8
+#EXTINF:-1 tvg-name="兵团卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",兵团卫视 HD
+http://111.48.34.178/000000000000/PLTV/88888888/224/3221230032/1.m3u8
+#EXTINF:-1 tvg-name="西藏卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",西藏卫视 HD
+http://111.48.34.236/000000000000/PLTV/88888888/224/3221230103/1.m3u8
+#EXTINF:-1 tvg-name="厦门卫视 SD" tvg-id="" tvg-logo="" group-title="卫视",厦门卫视 SD
+rtsp://111.48.34.138:1554/170000004112/HBGD8213740706910740489902289856
+#EXTINF:-1 tvg-name="三沙卫视 SD" tvg-id="" tvg-logo="" group-title="卫视",三沙卫视 SD
+rtsp://111.48.34.138:1554/170000004112/00000001000000050000000000000589
+#EXTINF:-1 tvg-name="康巴卫视 SD" tvg-id="" tvg-logo="" group-title="卫视",康巴卫视 SD
+rtsp://111.48.34.138:1554/170000004112/HBGD8790066950704414726368066759
+#EXTINF:-1 tvg-name="延边卫视 SD" tvg-id="" tvg-logo="" group-title="卫视",延边卫视 SD
+rtsp://111.48.34.138:1554/170000004112/HBGD8790062031491768322269017598
+#EXTINF:-1 tvg-name="山东教育 SD" tvg-id="" tvg-logo="" group-title="卫视",山东教育 SD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000553
+#EXTINF:-1 tvg-name="云南卫视 HD" tvg-id="" tvg-logo="" group-title="卫视",云南卫视 HD
+http://111.48.34.174/000000000000/PLTV/88888888/224/3221230637/1.m3u8
+#EXTINF:-1 tvg-name="都市剧场 HD" tvg-id="" tvg-logo="" group-title="数字",都市剧场 HD
+rtsp://111.48.34.138:1554/170000004112/HBGD9805154232409374729511476870
+#EXTINF:-1 tvg-name="生活时尚 HD" tvg-id="" tvg-logo="" group-title="数字",生活时尚 HD
+rtsp://111.48.34.138:1554/170000004112/HBGD9805148106502553603872020055
+#EXTINF:-1 tvg-name="法治天地 HD" tvg-id="" tvg-logo="" group-title="数字",法治天地 HD
+rtsp://111.48.34.138:1554/170000004112/HBGD9805147123567411206852572153
+#EXTINF:-1 tvg-name="金色学堂 HD" tvg-id="" tvg-logo="" group-title="数字",金色学堂 HD
+rtsp://111.48.34.138:1554/170000004112/HBGD9805145630420992009556577523
+#EXTINF:-1 tvg-name="东方财经 HD" tvg-id="" tvg-logo="" group-title="数字",东方财经 HD
+rtsp://111.48.34.138:1554/170000004112/HBGD9805155468386877444139298202
+#EXTINF:-1 tvg-name="乐游 HD" tvg-id="" tvg-logo="" group-title="数字",乐游 HD
+rtsp://111.48.34.138:1554/170000004112/HBGD9805144459512381444870761474
+#EXTINF:-1 tvg-name="游戏风云 HD" tvg-id="" tvg-logo="" group-title="数字",游戏风云 HD
+rtsp://111.48.34.138:1554/170000004112/HBGD9805158189928775682657390008
+#EXTINF:-1 tvg-name="金鹰纪实 HD" tvg-id="" tvg-logo="" group-title="数字",金鹰纪实 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000343
+#EXTINF:-1 tvg-name="快乐垂钓 HD" tvg-id="" tvg-logo="" group-title="数字",快乐垂钓 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000421
+#EXTINF:-1 tvg-name="梨园频道 HD" tvg-id="" tvg-logo="" group-title="数字",梨园频道 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000301
+#EXTINF:-1 tvg-name="文物宝库 HD" tvg-id="" tvg-logo="" group-title="数字",文物宝库 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000293
+#EXTINF:-1 tvg-name="武术世界 HD" tvg-id="" tvg-logo="" group-title="数字",武术世界 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000291
+#EXTINF:-1 tvg-name="四海钓鱼 HD" tvg-id="" tvg-logo="" group-title="数字",四海钓鱼 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000531
+#EXTINF:-1 tvg-name="汽摩 SD" tvg-id="" tvg-logo="" group-title="数字",汽摩 SD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000313
+#EXTINF:-1 tvg-name="书画频道 SD" tvg-id="" tvg-logo="" group-title="数字",书画频道 SD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000424
+#EXTINF:-1 tvg-name="国学频道 SD" tvg-id="" tvg-logo="" group-title="数字",国学频道 SD
+rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000284
+#EXTINF:-1 tvg-name="环球奇观 SD" tvg-id="" tvg-logo="" group-title="数字",环球奇观 SD
+rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000282
+#EXTINF:-1 tvg-name="纪实科教 HD" tvg-id="" tvg-logo="" group-title="数字",纪实科教 HD
+http://111.48.34.157/000000000000/PLTV/88888888/224/3221230696/1.m3u8
+#EXTINF:-1 tvg-name="晴彩青少 HD" tvg-id="" tvg-logo="" group-title="数字",晴彩青少 HD
+http://111.48.34.166/000000000000/PLTV/88888888/224/3221230584/1.m3u8
+#EXTINF:-1 tvg-name="晴彩篮球 HD" tvg-id="" tvg-logo="" group-title="数字",晴彩篮球 HD
+http://111.48.34.173/000000000000/PLTV/88888888/224/3221230336/1.m3u8
+#EXTINF:-1 tvg-name="晴彩竞技 HD" tvg-id="" tvg-logo="" group-title="数字",晴彩竞技 HD
+http://111.48.34.149/000000000000/PLTV/88888888/224/3221230371/1.m3u8
+#EXTINF:-1 tvg-name="晴彩广场舞 HD" tvg-id="" tvg-logo="" group-title="数字",晴彩广场舞 HD
+http://111.48.34.175/000000000000/PLTV/88888888/224/3221230582/1.m3u8
+#EXTINF:-1 tvg-name="五星体育 HD" tvg-id="" tvg-logo="" group-title="数字",五星体育 HD
+http://111.48.34.173/000000000000/PLTV/88888888/224/3221230697/1.m3u8
+#EXTINF:-1 tvg-name="百事通电竞 HD" tvg-id="" tvg-logo="" group-title="数字",百事通电竞 HD
+http://111.48.34.189/000000000000/PLTV/88888888/224/3221230654/1.m3u8
+#EXTINF:-1 tvg-name="百事通网游 HD" tvg-id="" tvg-logo="" group-title="数字",百事通网游 HD
+http://111.48.34.177/000000000000/PLTV/88888888/224/3221230061/1.m3u8
+#EXTINF:-1 tvg-name="百事通国外动漫 HD" tvg-id="" tvg-logo="" group-title="数字",百事通国外动漫 HD
+http://111.48.34.189/000000000000/PLTV/88888888/224/3221230658/1.m3u8
+#EXTINF:-1 tvg-name="百事通国外动漫1 HD" tvg-id="" tvg-logo="" group-title="数字",百事通国外动漫1 HD
+http://111.48.34.172/000000000000/PLTV/88888888/224/3221230652/1.m3u8
+#EXTINF:-1 tvg-name="百事通国产动漫 HD" tvg-id="" tvg-logo="" group-title="数字",百事通国产动漫 HD
+http://111.48.34.149/000000000000/PLTV/88888888/224/3221230695/1.m3u8
+#EXTINF:-1 tvg-name="百事通大片 HD" tvg-id="" tvg-logo="" group-title="数字",百事通大片 HD
+http://111.48.34.189/000000000000/PLTV/88888888/224/3221230664/1.m3u8
+#EXTINF:-1 tvg-name="百事通电影 HD" tvg-id="" tvg-logo="" group-title="数字",百事通电影 HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230640/1.m3u8
+#EXTINF:-1 tvg-name="百事通电影1 HD" tvg-id="" tvg-logo="" group-title="数字",百事通电影1 HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230683/1.m3u8
+#EXTINF:-1 tvg-name="百事通电影2 HD" tvg-id="" tvg-logo="" group-title="数字",百事通电影2 HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230691/1.m3u8
+#EXTINF:-1 tvg-name="百事通电影3 HD" tvg-id="" tvg-logo="" group-title="数字",百事通电影3 HD
+http://111.48.34.166/000000000000/PLTV/88888888/224/3221230638/1.m3u8
+#EXTINF:-1 tvg-name="百事通电影4 HD" tvg-id="" tvg-logo="" group-title="数字",百事通电影4 HD
+http://111.48.34.158/000000000000/PLTV/88888888/224/3221230656/1.m3u8
+#EXTINF:-1 tvg-name="百事通电视剧 HD" tvg-id="" tvg-logo="" group-title="数字",百事通电视剧 HD
+http://111.48.34.189/000000000000/PLTV/88888888/224/3221230679/1.m3u8
+#EXTINF:-1 tvg-name="百事通电视剧1 HD" tvg-id="" tvg-logo="" group-title="数字",百事通电视剧1 HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230642/1.m3u8
+#EXTINF:-1 tvg-name="百事通电视剧2 HD" tvg-id="" tvg-logo="" group-title="数字",百事通电视剧2 HD
+http://111.48.34.164/000000000000/PLTV/88888888/224/3221230675/1.m3u8
+#EXTINF:-1 tvg-name="百事通饮食 HD" tvg-id="" tvg-logo="" group-title="数字",百事通饮食 HD
+http://111.48.34.237/000000000000/PLTV/88888888/224/3221230650/1.m3u8
+#EXTINF:-1 tvg-name="百事通幼教 HD" tvg-id="" tvg-logo="" group-title="数字",百事通幼教 HD
+http://111.48.34.149/000000000000/PLTV/88888888/224/3221230685/1.m3u8
+#EXTINF:-1 tvg-name="百事通体育 HD" tvg-id="" tvg-logo="" group-title="数字",百事通体育 HD
+http://111.48.34.152/000000000000/PLTV/88888888/224/3221230687/1.m3u8
+#EXTINF:-1 tvg-name="百事通戏剧 HD" tvg-id="" tvg-logo="" group-title="数字",百事通戏剧 HD
+http://111.48.34.152/000000000000/PLTV/88888888/224/3221230693/1.m3u8
+#EXTINF:-1 tvg-name="百事通科教 HD" tvg-id="" tvg-logo="" group-title="数字",百事通科教 HD
+http://111.48.34.163/000000000000/PLTV/88888888/224/3221230648/1.m3u8
+#EXTINF:-1 tvg-name="百事通综艺 HD" tvg-id="" tvg-logo="" group-title="数字",百事通综艺 HD
+http://111.48.34.172/000000000000/PLTV/88888888/224/3221230681/1.m3u8
+#EXTINF:-1 tvg-name="央广购物 SD" tvg-id="" tvg-logo="" group-title="数字",央广购物 SD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000554
+#EXTINF:-1 tvg-name="聚鲨环球精选 SD" tvg-id="" tvg-logo="" group-title="数字",聚鲨环球精选 SD
+http://111.48.34.163/000000000000/PLTV/88888888/224/3221230596/1.m3u8
+#EXTINF:-1 tvg-name="魅力体育 HD" tvg-id="" tvg-logo="" group-title="数字",魅力体育 HD
+http://111.48.34.149/000000000000/PLTV/88888888/224/3221230617/1.m3u8
+#EXTINF:-1 tvg-name="优购物 SD" tvg-id="" tvg-logo="" group-title="数字",优购物 SD
+http://111.48.34.149/000000000000/PLTV/88888888/224/3221230627/1.m3u8
+#EXTINF:-1 tvg-name="湖北卫视 HD" tvg-id="" tvg-logo="" group-title="备用",湖北卫视 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000194
+#EXTINF:-1 tvg-name="湖北综合 HD" tvg-id="" tvg-logo="" group-title="备用",湖北综合 HD
+rtsp://111.48.34.138:1554/170000004112/10000100000000050000000002444593
+#EXTINF:-1 tvg-name="湖北经视 HD" tvg-id="" tvg-logo="" group-title="备用",湖北经视 HD
+rtsp://111.48.34.138:1554/170000004112/10000100000000050000000002444588
+#EXTINF:-1 tvg-name="湖北影视 HD" tvg-id="" tvg-logo="" group-title="备用",湖北影视 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000518
+#EXTINF:-1 tvg-name="湖北教育 HD" tvg-id="" tvg-logo="" group-title="备用",湖北教育 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000519
+#EXTINF:-1 tvg-name="湖北垄上 HD" tvg-id="" tvg-logo="" group-title="备用",湖北垄上 HD
+rtsp://111.48.34.138:1554/170000004112/10000100000000050000000002444600
+#EXTINF:-1 tvg-name="武汉新闻综合 HD" tvg-id="" tvg-logo="" group-title="备用",武汉新闻综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000429
+#EXTINF:-1 tvg-name="武汉电视剧 HD" tvg-id="" tvg-logo="" group-title="备用",武汉电视剧 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000430
+#EXTINF:-1 tvg-name="武汉教育 HD" tvg-id="" tvg-logo="" group-title="备用",武汉教育 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000369
+#EXTINF:-1 tvg-name="武汉都市文体 HD" tvg-id="" tvg-logo="" group-title="备用",武汉都市文体 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000632
+#EXTINF:-1 tvg-name="襄阳综合 HD" tvg-id="" tvg-logo="" group-title="备用",襄阳综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000450
+#EXTINF:-1 tvg-name="襄阳经济生活 HD" tvg-id="" tvg-logo="" group-title="备用",襄阳经济生活 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000451
+#EXTINF:-1 tvg-name="南漳综合 HD" tvg-id="" tvg-logo="" group-title="备用",南漳综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000453
+#EXTINF:-1 tvg-name="宜昌综合 HD" tvg-id="" tvg-logo="" group-title="备用",宜昌综合 HD
+http://111.48.34.157/000000000000/PLTV/88888888/224/3221230587/1.m3u8
+#EXTINF:-1 tvg-name="宜昌旅游生活 HD" tvg-id="" tvg-logo="" group-title="备用",宜昌旅游生活 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000440
+#EXTINF:-1 tvg-name="秭归综合 HD" tvg-id="" tvg-logo="" group-title="备用",秭归综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000473
+#EXTINF:-1 tvg-name="巴东综合 HD" tvg-id="" tvg-logo="" group-title="备用",巴东综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000526
+#EXTINF:-1 tvg-name="长阳综合 HD" tvg-id="" tvg-logo="" group-title="备用",长阳综合 HD
+https://changyang-live21.cjyun.org/10114/s10114-cy1t.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-69b7adceccbc5ea8f2cc6f34b34171af
+#EXTINF:-1 tvg-name="荆州新闻综合 HD" tvg-id="" tvg-logo="" group-title="备用",荆州新闻综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000311
+#EXTINF:-1 tvg-name="荆州垄上 HD" tvg-id="" tvg-logo="" group-title="备用",荆州垄上 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000378
+#EXTINF:-1 tvg-name="孝感新闻综合 HD" tvg-id="" tvg-logo="" group-title="备用",孝感新闻综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000551
+#EXTINF:-1 tvg-name="孝感生活 HD" tvg-id="" tvg-logo="" group-title="备用",孝感生活 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000552
+#EXTINF:-1 tvg-name="孝昌新闻党建 HD" tvg-id="" tvg-logo="" group-title="备用",孝昌新闻党建 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000437
+#EXTINF:-1 tvg-name="应城综合 HD" tvg-id="" tvg-logo="" group-title="备用",应城综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000524
+#EXTINF:-1 tvg-name="汉川综合 HD" tvg-id="" tvg-logo="" group-title="备用",汉川综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000529
+#EXTINF:-1 tvg-name="大悟综合 HD" tvg-id="" tvg-logo="" group-title="备用",大悟综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000468
+#EXTINF:-1 tvg-name="安陆综合 HD" tvg-id="" tvg-logo="" group-title="备用",安陆综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000630
+#EXTINF:-1 tvg-name="黄冈新闻综合 HD" tvg-id="" tvg-logo="" group-title="备用",黄冈新闻综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000330
+#EXTINF:-1 tvg-name="黄冈生活频道 HD" tvg-id="" tvg-logo="" group-title="备用",黄冈生活频道 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000331
+#EXTINF:-1 tvg-name="麻城综合 HD" tvg-id="" tvg-logo="" group-title="备用",麻城综合 HD
+https://video.yscxy.cn:8888/mctv1.m3u8
+#EXTINF:-1 tvg-name="荆门新闻综合 HD" tvg-id="" tvg-logo="" group-title="备用",荆门新闻综合 HD
+http://111.48.34.185/000000000000/PLTV/88888888/224/3221230574/1.m3u8
+#EXTINF:-1 tvg-name="黄石新闻综合 HD" tvg-id="" tvg-logo="" group-title="备用",黄石新闻综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000497
+#EXTINF:-1 tvg-name="黄石都市频道 HD" tvg-id="" tvg-logo="" group-title="备用",黄石都市频道 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000498
+#EXTINF:-1 tvg-name="鄂州新闻综合 HD" tvg-id="" tvg-logo="" group-title="备用",鄂州新闻综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000460
+#EXTINF:-1 tvg-name="鄂州文旅生活 HD" tvg-id="" tvg-logo="" group-title="备用",鄂州文旅生活 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000461
+#EXTINF:-1 tvg-name="咸宁综合 HD" tvg-id="" tvg-logo="" group-title="备用",咸宁综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000380
+#EXTINF:-1 tvg-name="咸宁经济生活 HD" tvg-id="" tvg-logo="" group-title="备用",咸宁经济生活 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000381
+#EXTINF:-1 tvg-name="通城综合 HD" tvg-id="" tvg-logo="" group-title="备用",通城综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000534
+#EXTINF:-1 tvg-name="通山综合 SD" tvg-id="" tvg-logo="" group-title="备用",通山综合 SD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000540
+#EXTINF:-1 tvg-name="赤壁综合 HD" tvg-id="" tvg-logo="" group-title="备用",赤壁综合 HD
+https://chibi-live21.cjyun.org/10138/s10138-CBTV1.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-90d01dc5111710ab4196d08997323917
+#EXTINF:-1 tvg-name="随州综合 HD" tvg-id="" tvg-logo="" group-title="备用",随州综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000218
+#EXTINF:-1 tvg-name="随州农村 HD" tvg-id="" tvg-logo="" group-title="备用",随州农村 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000219
+#EXTINF:-1 tvg-name="广水综合 HD" tvg-id="" tvg-logo="" group-title="备用",广水综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000506
+#EXTINF:-1 tvg-name="恩施文旅 HD" tvg-id="" tvg-logo="" group-title="备用",恩施文旅 HD
+https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_1811.m3u8?auth_key=3319694126-0-0-1ba863f6b32d03b00e53bd9ec9d9df5d&extra_key=wAQ9vlCHeL4fzuS3VjIlG2QJKgNspzImYTSsqRkepGDZZXn6UrGPU5kHyU7VOGAGcL13G9UT61GYPrlBgj7-SDOEE_ASvl968tOCgOiZgNlhxgba89zK3AuKiTxpo7LTKXpwh5eNw_LobzUelMLOUg
+#EXTINF:-1 tvg-name="咸丰综合 HD" tvg-id="" tvg-logo="" group-title="备用",咸丰综合 HD
+https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_3567.m3u8?auth_key=4867549325-0-0-cc7ce201270f1bfda8bd5c54e0e5739c&extra_key=hKfYhS2z6614oV0yCs-AFVt7IpvlJJgoGCHOij1q2onFz-Yr5Us2Cd41rIlv4l1XjWrMXCVgYMdOmrNAgjF2W_2a6vxf1HxtHHoYEC6BCIqSeo4VGtaHFxadD2xtzAtmsjFPKB3DP_Ev_ci_KC8TQllAks-AnwmJWoohc4XLA6Q
+#EXTINF:-1 tvg-name="十堰新闻综合 HD" tvg-id="" tvg-logo="" group-title="备用",十堰新闻综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000400
+#EXTINF:-1 tvg-name="十堰经济旅游 HD" tvg-id="" tvg-logo="" group-title="备用",十堰经济旅游 HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230368/1.m3u8
+#EXTINF:-1 tvg-name="丹江口综合 HD" tvg-id="" tvg-logo="" group-title="备用",丹江口综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000536
+#EXTINF:-1 tvg-name="天门综合 HD" tvg-id="" tvg-logo="" group-title="备用",天门综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000236
+#EXTINF:-1 tvg-name="潜江综合 HD" tvg-id="" tvg-logo="" group-title="备用",潜江综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000510
+#EXTINF:-1 tvg-name="仙桃综合 HD" tvg-id="" tvg-logo="" group-title="备用",仙桃综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000225
+#EXTINF:-1 tvg-name="十堰经济 HD" tvg-id="" tvg-logo="" group-title="备用",十堰经济 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000399
+#EXTINF:-1 tvg-name="宜昌综合 HD" tvg-id="" tvg-logo="" group-title="备用",宜昌综合 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000438
+#EXTINF:-1 tvg-name="湖北经视 SD" tvg-id="" tvg-logo="" group-title="备用",湖北经视 SD
+rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000165
+#EXTINF:-1 tvg-name="湖北经视 HD" tvg-id="" tvg-logo="" group-title="备用",湖北经视 HD
+http://111.48.34.174/000000000000/PLTV/88888888/224/3221230388/1.m3u8
+#EXTINF:-1 tvg-name="湖北垄上 HD" tvg-id="" tvg-logo="" group-title="备用",湖北垄上 HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230390/1.m3u8
+#EXTINF:-1 tvg-name="湖北综合 HD" tvg-id="" tvg-logo="" group-title="备用",湖北综合 HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230439/1.m3u8
+#EXTINF:-1 tvg-name="湖北卫视 HD" tvg-id="" tvg-logo="" group-title="备用",湖北卫视 HD
+http://111.48.34.152/000000000000/PLTV/88888888/224/3221230509/1.m3u8
+#EXTINF:-1 tvg-name="孝感生活 HD" tvg-id="" tvg-logo="" group-title="备用",孝感生活 HD
+http://111.48.34.237/000000000000/PLTV/88888888/224/3221230534/1.m3u8
+#EXTINF:-1 tvg-name="都市频道 HD" tvg-id="" tvg-logo="" group-title="备用",都市频道 HD
+http://111.48.34.163/000000000000/PLTV/88888888/224/3221230558/1.m3u8
+#EXTINF:-1 tvg-name="湖北垄上 HD" tvg-id="" tvg-logo="" group-title="备用",湖北垄上 HD
+http://111.48.34.149/000000000000/PLTV/88888888/224/3221230560/1.m3u8
+#EXTINF:-1 tvg-name="生活频道 HD" tvg-id="" tvg-logo="" group-title="备用",生活频道 HD
+http://111.48.34.236/000000000000/PLTV/88888888/224/3221230566/1.m3u8
+#EXTINF:-1 tvg-name="宜昌旅游生活 HD" tvg-id="" tvg-logo="" group-title="备用",宜昌旅游生活 HD
+http://111.48.34.149/000000000000/PLTV/88888888/224/3221230589/1.m3u8
+#EXTINF:-1 tvg-name="广水综合 HD" tvg-id="" tvg-logo="" group-title="备用",广水综合 HD
+http://111.48.34.185/000000000000/PLTV/88888888/224/3221230593/1.m3u8
+#EXTINF:-1 tvg-name="CCTV14 HD" tvg-id="" tvg-logo="" group-title="备用",CCTV14 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000362
+#EXTINF:-1 tvg-name="哈哈炫动 HD" tvg-id="" tvg-logo="" group-title="备用",哈哈炫动 HD
+http://111.48.34.156/000000000000/PLTV/88888888/224/3221230578/1.m3u8
+#EXTINF:-1 tvg-name="金鹰卡通 HD" tvg-id="" tvg-logo="" group-title="备用",金鹰卡通 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000613
+#EXTINF:-1 tvg-name="金鹰卡通 HD" tvg-id="" tvg-logo="" group-title="备用",金鹰卡通 HD
+http://111.48.34.174/000000000000/PLTV/88888888/224/3221230468/1.m3u8
+#EXTINF:-1 tvg-name="卡酷少儿 HD" tvg-id="" tvg-logo="" group-title="备用",卡酷少儿 HD
+rtsp://111.48.34.138:1554/170000004112/HBGD7833080911839600643336215800
+#EXTINF:-1 tvg-name="卡酷少儿 HD" tvg-id="" tvg-logo="" group-title="备用",卡酷少儿 HD
+http://111.48.34.159/000000000000/PLTV/88888888/224/3221230040/1.m3u8
+#EXTINF:-1 tvg-name="动漫秀场 HD" tvg-id="" tvg-logo="" group-title="备用",动漫秀场 HD
+rtsp://111.48.34.138:1554/170000004112/HBGD9805143433502638082196954568
+#EXTINF:-1 tvg-name="动漫秀场 HD" tvg-id="" tvg-logo="" group-title="备用",动漫秀场 HD
+http://111.48.34.150/000000000000/PLTV/88888888/224/3221230621/1.m3u8
+#EXTINF:-1 tvg-name="嘉佳卡通 SD" tvg-id="" tvg-logo="" group-title="备用",嘉佳卡通 SD
+http://111.48.34.149/000000000000/PLTV/88888888/224/3221230580/1.m3u8
+#EXTINF:-1 tvg-name="动漫秀场 HD" tvg-id="" tvg-logo="" group-title="备用",动漫秀场 HD
+http://111.48.34.152/000000000000/PLTV/88888888/224/3221230544/1.m3u8
+#EXTINF:-1 tvg-name="CCTV4K HD" tvg-id="" tvg-logo="" group-title="备用",CCTV4K HD
+rtsp://111.48.34.138:1554/170000004112/HBGD9935055570721873923307127370
+#EXTINF:-1 tvg-name="CCTV4K HD" tvg-id="" tvg-logo="" group-title="备用",CCTV4K HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230518/1.m3u8
+#EXTINF:-1 tvg-name="湖南卫视 4K" tvg-id="" tvg-logo="" group-title="备用",湖南卫视 4K
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230690/1.m3u8
+#EXTINF:-1 tvg-name="多彩文体 HD" tvg-id="" tvg-logo="" group-title="备用",多彩文体 HD
+http://111.48.34.150/000000000000/PLTV/88888888/224/3221230553/1.m3u8
+#EXTINF:-1 tvg-name="CCTV1 HD" tvg-id="" tvg-logo="" group-title="备用",CCTV1 HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230440/1.m3u8
+#EXTINF:-1 tvg-name="CCTV1 HD" tvg-id="" tvg-logo="" group-title="备用",CCTV1 HD
+http://111.48.34.157/000000000000/PLTV/88888888/224/3221230563/1.m3u8
+#EXTINF:-1 tvg-name="CCTV1 HD" tvg-id="" tvg-logo="" group-title="备用",CCTV1 HD
+http://111.48.34.159/000000000000/PLTV/88888888/224/3221230606/1.m3u8
+#EXTINF:-1 tvg-name="CCTV2 HD" tvg-id="" tvg-logo="" group-title="备用",CCTV2 HD
+http://111.48.34.172/000000000000/PLTV/88888888/224/3221230359/1.m3u8
+#EXTINF:-1 tvg-name="CCTV3 HD" tvg-id="" tvg-logo="" group-title="备用",CCTV3 HD
+http://111.48.34.163/000000000000/PLTV/88888888/224/3221230150/1.m3u8
+#EXTINF:-1 tvg-name="CCTV3 HD" tvg-id="" tvg-logo="" group-title="备用",CCTV3 HD
+http://111.48.34.164/000000000000/PLTV/88888888/224/3221230394/1.m3u8
+#EXTINF:-1 tvg-name="CCTV4 HD" tvg-id="" tvg-logo="" group-title="备用",CCTV4 HD
+http://111.48.34.152/000000000000/PLTV/88888888/224/3221230489/1.m3u8
+#EXTINF:-1 tvg-name="CCTV4欧洲 HD" tvg-id="" tvg-logo="" group-title="备用",CCTV4欧洲 HD
+http://111.48.34.152/000000000000/PLTV/88888888/224/3221230530/1.m3u8
+#EXTINF:-1 tvg-name="CCTV4美洲 HD" tvg-id="" tvg-logo="" group-title="备用",CCTV4美洲 HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230668/1.m3u8
+#EXTINF:-1 tvg-name="CCTV5 HD" tvg-id="" tvg-logo="" group-title="备用",CCTV5 HD
+http://111.48.34.159/000000000000/PLTV/88888888/224/3221230400/1.m3u8
+#EXTINF:-1 tvg-name="CCTV5+ HD" tvg-id="" tvg-logo="" group-title="备用",CCTV5+ HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230455/1.m3u8
+#EXTINF:-1 tvg-name="CCTV5+ HD" tvg-id="" tvg-logo="" group-title="备用",CCTV5+ HD
+http://111.48.34.237/000000000000/PLTV/88888888/224/3221230694/1.m3u8
+#EXTINF:-1 tvg-name="CCTV6 HD" tvg-id="" tvg-logo="" group-title="备用",CCTV6 HD
+http://111.48.34.185/000000000000/PLTV/88888888/224/3221230451/1.m3u8
+#EXTINF:-1 tvg-name="CCTV7 HD" tvg-id="" tvg-logo="" group-title="备用",CCTV7 HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230442/1.m3u8
+#EXTINF:-1 tvg-name="CCTV8 HD" tvg-id="" tvg-logo="" group-title="备用",CCTV8 HD
+http://111.48.34.173/000000000000/PLTV/88888888/224/3221230445/1.m3u8
+#EXTINF:-1 tvg-name="CCTV9 HD" tvg-id="" tvg-logo="" group-title="备用",CCTV9 HD
+http://111.48.34.172/000000000000/PLTV/88888888/224/3221230330/1.m3u8
+#EXTINF:-1 tvg-name="CCTV10 HD" tvg-id="" tvg-logo="" group-title="备用",CCTV10 HD
+http://111.48.34.159/000000000000/PLTV/88888888/224/3221230491/1.m3u8
+#EXTINF:-1 tvg-name="CCTV11 HD" tvg-id="" tvg-logo="" group-title="备用",CCTV11 HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230444/1.m3u8
+#EXTINF:-1 tvg-name="CCTV12 HD" tvg-id="" tvg-logo="" group-title="备用",CCTV12 HD
+http://111.48.34.163/000000000000/PLTV/88888888/224/3221230363/1.m3u8
+#EXTINF:-1 tvg-name="CCTV13 HD" tvg-id="" tvg-logo="" group-title="备用",CCTV13 HD
+http://111.48.34.175/000000000000/PLTV/88888888/224/3221230493/1.m3u8
+#EXTINF:-1 tvg-name="CCTV15 HD" tvg-id="" tvg-logo="" group-title="备用",CCTV15 HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230495/1.m3u8
+#EXTINF:-1 tvg-name="CCTV17 HD" tvg-id="" tvg-logo="" group-title="备用",CCTV17 HD
+http://111.48.34.178/000000000000/PLTV/88888888/224/3221230447/1.m3u8
+#EXTINF:-1 tvg-name="CGTN HD" tvg-id="" tvg-logo="" group-title="备用",CGTN HD
+http://111.48.34.163/000000000000/PLTV/88888888/224/3221230396/1.m3u8
+#EXTINF:-1 tvg-name="CGTN纪录 HD" tvg-id="" tvg-logo="" group-title="备用",CGTN纪录 HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230430/1.m3u8
+#EXTINF:-1 tvg-name="CGTN纪录 HD" tvg-id="" tvg-logo="" group-title="备用",CGTN纪录 HD
+http://111.48.34.158/000000000000/PLTV/88888888/224/3221230529/1.m3u8
+#EXTINF:-1 tvg-name="CGTN阿语 HD" tvg-id="" tvg-logo="" group-title="备用",CGTN阿语 HD
+http://111.48.34.185/000000000000/PLTV/88888888/224/3221230402/1.m3u8
+#EXTINF:-1 tvg-name="CGTN俄语 HD" tvg-id="" tvg-logo="" group-title="备用",CGTN俄语 HD
+http://111.48.34.174/000000000000/PLTV/88888888/224/3221230408/1.m3u8
+#EXTINF:-1 tvg-name="CGTN法语 HD" tvg-id="" tvg-logo="" group-title="备用",CGTN法语 HD
+http://111.48.34.159/000000000000/PLTV/88888888/224/3221230453/1.m3u8
+#EXTINF:-1 tvg-name="CGTN西语 HD" tvg-id="" tvg-logo="" group-title="备用",CGTN西语 HD
+http://111.48.34.166/000000000000/PLTV/88888888/224/3221230398/1.m3u8
+#EXTINF:-1 tvg-name="CETV2 SD" tvg-id="" tvg-logo="" group-title="备用",CETV2 SD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230389/1.m3u8
+#EXTINF:-1 tvg-name="CETV4 HD" tvg-id="" tvg-logo="" group-title="备用",CETV4 HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230466/1.m3u8
+#EXTINF:-1 tvg-name="兵器科技 HD" tvg-id="" tvg-logo="" group-title="备用",兵器科技 HD
+http://111.48.34.149/000000000000/PLTV/88888888/224/3221230537/1.m3u8
+#EXTINF:-1 tvg-name="世界地理 HD" tvg-id="" tvg-logo="" group-title="备用",世界地理 HD
+http://111.48.34.189/000000000000/PLTV/88888888/224/3221230486/1.m3u8
+#EXTINF:-1 tvg-name="怀旧剧场 SD" tvg-id="" tvg-logo="" group-title="备用",怀旧剧场 SD
+http://111.48.34.157/000000000000/PLTV/88888888/224/3221230543/1.m3u8
+#EXTINF:-1 tvg-name="风云音乐 SD" tvg-id="" tvg-logo="" group-title="备用",风云音乐 SD
+http://111.48.34.174/000000000000/PLTV/88888888/224/3221230541/1.m3u8
+#EXTINF:-1 tvg-name="央视台球 HD" tvg-id="" tvg-logo="" group-title="备用",央视台球 HD
+http://111.48.34.185/000000000000/PLTV/88888888/224/3221230173/1.m3u8
+#EXTINF:-1 tvg-name="央视台球 HD" tvg-id="" tvg-logo="" group-title="备用",央视台球 HD
+http://111.48.34.174/000000000000/PLTV/88888888/224/3221230484/1.m3u8
+#EXTINF:-1 tvg-name="高尔夫网球 HD" tvg-id="" tvg-logo="" group-title="备用",高尔夫网球 HD
+http://111.48.34.164/000000000000/PLTV/88888888/224/3221230535/1.m3u8
+#EXTINF:-1 tvg-name="风云足球 HD" tvg-id="" tvg-logo="" group-title="备用",风云足球 HD
+http://111.48.34.166/000000000000/PLTV/88888888/224/3221230482/1.m3u8
+#EXTINF:-1 tvg-name="第一剧场 HD" tvg-id="" tvg-logo="" group-title="备用",第一剧场 HD
+http://111.48.34.175/000000000000/PLTV/88888888/224/3221230488/1.m3u8
+#EXTINF:-1 tvg-name="CHC影迷电影 HD" tvg-id="" tvg-logo="" group-title="备用",CHC影迷电影 HD
+http://111.48.34.236/000000000000/PLTV/88888888/224/3221230483/1.m3u8
+#EXTINF:-1 tvg-name="CHC家庭影院 HD" tvg-id="" tvg-logo="" group-title="备用",CHC家庭影院 HD
+http://111.48.34.164/000000000000/PLTV/88888888/224/3221230481/1.m3u8
+#EXTINF:-1 tvg-name="凤凰资讯 HD" tvg-id="" tvg-logo="" group-title="备用",凤凰资讯 HD
+http://111.48.34.150/000000000000/PLTV/88888888/224/3221230647/1.m3u8
+#EXTINF:-1 tvg-name="东方卫视 HD" tvg-id="" tvg-logo="" group-title="备用",东方卫视 HD
+http://111.48.34.189/000000000000/PLTV/88888888/224/3221230448/1.m3u8
+#EXTINF:-1 tvg-name="江苏卫视 HD" tvg-id="" tvg-logo="" group-title="备用",江苏卫视 HD
+http://111.48.34.159/000000000000/PLTV/88888888/224/3221230497/1.m3u8
+#EXTINF:-1 tvg-name="浙江卫视 HD" tvg-id="" tvg-logo="" group-title="备用",浙江卫视 HD
+http://111.48.34.236/000000000000/PLTV/88888888/224/3221230460/1.m3u8
+#EXTINF:-1 tvg-name="北京卫视 HD" tvg-id="" tvg-logo="" group-title="备用",北京卫视 HD
+http://111.48.34.178/000000000000/PLTV/88888888/224/3221230501/1.m3u8
+#EXTINF:-1 tvg-name="广东卫视 HD" tvg-id="" tvg-logo="" group-title="备用",广东卫视 HD
+http://111.48.34.178/000000000000/PLTV/88888888/224/3221230503/1.m3u8
+#EXTINF:-1 tvg-name="深圳卫视 HD" tvg-id="" tvg-logo="" group-title="备用",深圳卫视 HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230454/1.m3u8
+#EXTINF:-1 tvg-name="安徽卫视 HD" tvg-id="" tvg-logo="" group-title="备用",安徽卫视 HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230505/1.m3u8
+#EXTINF:-1 tvg-name="江西卫视 HD" tvg-id="" tvg-logo="" group-title="备用",江西卫视 HD
+http://111.48.34.177/000000000000/PLTV/88888888/224/3221230519/1.m3u8
+#EXTINF:-1 tvg-name="辽宁卫视 HD" tvg-id="" tvg-logo="" group-title="备用",辽宁卫视 HD
+http://111.48.34.173/000000000000/PLTV/88888888/224/3221230464/1.m3u8
+#EXTINF:-1 tvg-name="山东卫视 HD" tvg-id="" tvg-logo="" group-title="备用",山东卫视 HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230456/1.m3u8
+#EXTINF:-1 tvg-name="天津卫视 HD" tvg-id="" tvg-logo="" group-title="备用",天津卫视 HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230458/1.m3u8
+#EXTINF:-1 tvg-name="重庆卫视 HD" tvg-id="" tvg-logo="" group-title="备用",重庆卫视 HD
+http://111.48.34.177/000000000000/PLTV/88888888/224/3221230139/1.m3u8
+#EXTINF:-1 tvg-name="东南卫视 HD" tvg-id="" tvg-logo="" group-title="备用",东南卫视 HD
+http://111.48.34.178/000000000000/PLTV/88888888/224/3221230507/1.m3u8
+#EXTINF:-1 tvg-name="贵州卫视 HD" tvg-id="" tvg-logo="" group-title="备用",贵州卫视 HD
+http://111.48.34.156/000000000000/PLTV/88888888/224/3221230138/1.m3u8
+#EXTINF:-1 tvg-name="四川卫视 HD" tvg-id="" tvg-logo="" group-title="备用",四川卫视 HD
+http://111.48.34.185/000000000000/PLTV/88888888/224/3221230140/1.m3u8
+#EXTINF:-1 tvg-name="河北卫视 HD" tvg-id="" tvg-logo="" group-title="备用",河北卫视 HD
+http://111.48.34.149/000000000000/PLTV/88888888/224/3221230143/1.m3u8
+#EXTINF:-1 tvg-name="海南卫视 HD" tvg-id="" tvg-logo="" group-title="备用",海南卫视 HD
+http://111.48.34.150/000000000000/PLTV/88888888/224/3221230141/1.m3u8
+#EXTINF:-1 tvg-name="广西卫视 HD" tvg-id="" tvg-logo="" group-title="备用",广西卫视 HD
+http://111.48.34.158/000000000000/PLTV/88888888/224/3221230328/1.m3u8
+#EXTINF:-1 tvg-name="吉林卫视 HD" tvg-id="" tvg-logo="" group-title="备用",吉林卫视 HD
+http://111.48.34.175/000000000000/PLTV/88888888/224/3221230361/1.m3u8
+#EXTINF:-1 tvg-name="陕西卫视 SD" tvg-id="" tvg-logo="" group-title="备用",陕西卫视 SD
+rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000068
+#EXTINF:-1 tvg-name="陕西卫视 HD" tvg-id="" tvg-logo="" group-title="备用",陕西卫视 HD
+http://111.48.34.178/000000000000/PLTV/88888888/224/3221230711/1.m3u8
+#EXTINF:-1 tvg-name="山西卫视 SD" tvg-id="" tvg-logo="" group-title="备用",山西卫视 SD
+rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000077
+#EXTINF:-1 tvg-name="山西卫视 HD" tvg-id="" tvg-logo="" group-title="备用",山西卫视 HD
+http://111.48.34.175/000000000000/PLTV/88888888/224/3221230713/1.m3u8
+#EXTINF:-1 tvg-name="内蒙古卫视 SD" tvg-id="" tvg-logo="" group-title="备用",内蒙古卫视 SD
+rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000148
+#EXTINF:-1 tvg-name="甘肃卫视 HD" tvg-id="" tvg-logo="" group-title="备用",甘肃卫视 HD
+http://111.48.34.158/000000000000/PLTV/88888888/224/3221230502/1.m3u8
+#EXTINF:-1 tvg-name="甘肃卫视 HD" tvg-id="" tvg-logo="" group-title="备用",甘肃卫视 HD
+http://111.48.34.175/000000000000/PLTV/88888888/224/3221230521/1.m3u8
+#EXTINF:-1 tvg-name="新疆卫视 HD" tvg-id="" tvg-logo="" group-title="备用",新疆卫视 HD
+http://111.48.34.172/000000000000/PLTV/88888888/224/3221230030/1.m3u8
+#EXTINF:-1 tvg-name="兵团卫视 HD" tvg-id="" tvg-logo="" group-title="备用",兵团卫视 HD
+http://111.48.34.185/000000000000/PLTV/88888888/224/3221230661/1.m3u8
+#EXTINF:-1 tvg-name="西藏卫视 HD" tvg-id="" tvg-logo="" group-title="备用",西藏卫视 HD
+http://111.48.34.152/000000000000/PLTV/88888888/224/3221230624/1.m3u8
+#EXTINF:-1 tvg-name="厦门卫视 SD" tvg-id="" tvg-logo="" group-title="备用",厦门卫视 SD
+http://111.48.34.185/000000000000/PLTV/88888888/224/3221230498/1.m3u8
+#EXTINF:-1 tvg-name="康巴卫视 SD" tvg-id="" tvg-logo="" group-title="备用",康巴卫视 SD
+http://111.48.34.150/000000000000/PLTV/88888888/224/3221230555/1.m3u8
+#EXTINF:-1 tvg-name="延边卫视 SD" tvg-id="" tvg-logo="" group-title="备用",延边卫视 SD
+http://111.48.34.150/000000000000/PLTV/88888888/224/3221230557/1.m3u8
+#EXTINF:-1 tvg-name="山东教育 SD" tvg-id="" tvg-logo="" group-title="备用",山东教育 SD
+http://111.48.34.185/000000000000/PLTV/88888888/224/3221230459/1.m3u8
+#EXTINF:-1 tvg-name="都市剧场 HD" tvg-id="" tvg-logo="" group-title="备用",都市剧场 HD
+http://111.48.34.152/000000000000/PLTV/88888888/224/3221230619/1.m3u8
+#EXTINF:-1 tvg-name="生活时尚 HD" tvg-id="" tvg-logo="" group-title="备用",生活时尚 HD
+http://111.48.34.172/000000000000/PLTV/88888888/224/3221230611/1.m3u8
+#EXTINF:-1 tvg-name="法治天地 HD" tvg-id="" tvg-logo="" group-title="备用",法治天地 HD
+http://111.48.34.156/000000000000/PLTV/88888888/224/3221230590/1.m3u8
+#EXTINF:-1 tvg-name="法治天地 HD" tvg-id="" tvg-logo="" group-title="备用",法治天地 HD
+http://111.48.34.158/000000000000/PLTV/88888888/224/3221230609/1.m3u8
+#EXTINF:-1 tvg-name="金色学堂 HD" tvg-id="" tvg-logo="" group-title="备用",金色学堂 HD
+http://111.48.34.150/000000000000/PLTV/88888888/224/3221230586/1.m3u8
+#EXTINF:-1 tvg-name="金色学堂 HD" tvg-id="" tvg-logo="" group-title="备用",金色学堂 HD
+http://111.48.34.157/000000000000/PLTV/88888888/224/3221230603/1.m3u8
+#EXTINF:-1 tvg-name="东方财经 HD" tvg-id="" tvg-logo="" group-title="备用",东方财经 HD
+http://111.48.34.152/000000000000/PLTV/88888888/224/3221230592/1.m3u8
+#EXTINF:-1 tvg-name="乐游 HD" tvg-id="" tvg-logo="" group-title="备用",乐游 HD
+http://111.48.34.157/000000000000/PLTV/88888888/224/3221230588/1.m3u8
+#EXTINF:-1 tvg-name="乐游 HD" tvg-id="" tvg-logo="" group-title="备用",乐游 HD
+http://111.48.34.158/000000000000/PLTV/88888888/224/3221230595/1.m3u8
+#EXTINF:-1 tvg-name="游戏风云 HD" tvg-id="" tvg-logo="" group-title="备用",游戏风云 HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230623/1.m3u8
+#EXTINF:-1 tvg-name="金鹰纪实 HD" tvg-id="" tvg-logo="" group-title="备用",金鹰纪实 HD
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000353
+#EXTINF:-1 tvg-name="金鹰纪实 HD" tvg-id="" tvg-logo="" group-title="备用",金鹰纪实 HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230420/1.m3u8
+#EXTINF:-1 tvg-name="快乐垂钓 HD" tvg-id="" tvg-logo="" group-title="备用",快乐垂钓 HD
+http://111.48.34.159/000000000000/PLTV/88888888/224/3221230479/1.m3u8
+#EXTINF:-1 tvg-name="文物宝库 HD" tvg-id="" tvg-logo="" group-title="备用",文物宝库 HD
+http://111.48.34.175/000000000000/PLTV/88888888/224/3221230547/1.m3u8
+#EXTINF:-1 tvg-name="武术世界 HD" tvg-id="" tvg-logo="" group-title="备用",武术世界 HD
+http://111.48.34.158/000000000000/PLTV/88888888/224/3221230549/1.m3u8
+#EXTINF:-1 tvg-name="四海钓鱼 HD" tvg-id="" tvg-logo="" group-title="备用",四海钓鱼 HD
+http://111.48.34.150/000000000000/PLTV/88888888/224/3221230605/1.m3u8
+#EXTINF:-1 tvg-name="汽摩 SD" tvg-id="" tvg-logo="" group-title="备用",汽摩 SD
+http://111.48.34.149/000000000000/PLTV/88888888/224/3221230490/1.m3u8
+#EXTINF:-1 tvg-name="书画频道 SD" tvg-id="" tvg-logo="" group-title="备用",书画频道 SD
+http://111.48.34.236/000000000000/PLTV/88888888/224/3221230485/1.m3u8
+#EXTINF:-1 tvg-name="国学频道 SD" tvg-id="" tvg-logo="" group-title="备用",国学频道 SD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230443/1.m3u8
+#EXTINF:-1 tvg-name="环球奇观 SD" tvg-id="" tvg-logo="" group-title="备用",环球奇观 SD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230392/1.m3u8
+#EXTINF:-1 tvg-name="央广购物 SD" tvg-id="" tvg-logo="" group-title="备用",央广购物 SD
+http://111.48.34.172/000000000000/PLTV/88888888/224/3221230412/1.m3u8
+#EXTINF:-1 tvg-name="百视通宣传片 HD" tvg-id="" tvg-logo="" group-title="备用",百视通宣传片 HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230031/1.m3u8
+#EXTINF:-1 tvg-name="百视通宣传片 HD" tvg-id="" tvg-logo="" group-title="备用",百视通宣传片 HD
+http://111.48.34.177/000000000000/PLTV/88888888/224/3221230052/1.m3u8
+#EXTINF:-1 tvg-name="百视通宣传片 HD" tvg-id="" tvg-logo="" group-title="备用",百视通宣传片 HD
+http://111.48.34.175/000000000000/PLTV/88888888/224/3221230054/1.m3u8
+#EXTINF:-1 tvg-name="百视通宣传片 HD" tvg-id="" tvg-logo="" group-title="备用",百视通宣传片 HD
+http://111.48.34.173/000000000000/PLTV/88888888/224/3221230056/1.m3u8
+#EXTINF:-1 tvg-name="百视通宣传片 HD" tvg-id="" tvg-logo="" group-title="备用",百视通宣传片 HD
+http://111.48.34.146/000000000000/PLTV/88888888/224/3221230058/1.m3u8
+#EXTINF:-1 tvg-name="百视通宣传片 HD" tvg-id="" tvg-logo="" group-title="备用",百视通宣传片 HD
+http://111.48.34.175/000000000000/PLTV/88888888/224/3221230063/1.m3u8
+#EXTINF:-1 tvg-name="百视通宣传片 HD" tvg-id="" tvg-logo="" group-title="备用",百视通宣传片 HD
+http://111.48.34.159/000000000000/PLTV/88888888/224/3221230065/1.m3u8
+#EXTINF:-1 tvg-name="百视通宣传片 HD" tvg-id="" tvg-logo="" group-title="备用",百视通宣传片 HD
+http://111.48.34.172/000000000000/PLTV/88888888/224/3221230067/1.m3u8
+#EXTINF:-1 tvg-name="百视通宣传片 HD" tvg-id="" tvg-logo="" group-title="备用",百视通宣传片 HD
+http://111.48.34.159/000000000000/PLTV/88888888/224/3221230069/1.m3u8
+#EXTINF:-1 tvg-name="CCTV-1 SD" tvg-id="" tvg-logo="" group-title="备用",CCTV-1 SD
+rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000033
